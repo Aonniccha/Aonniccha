@@ -1,25 +1,93 @@
-Hi ![](https://user-images.githubusercontent.com/18350557/176309783-0785949b-9127-417c-8b55-ab5a4333674e.gif) My name is Aonnicccha Camnuan
-===========================================================================================================================================
+# Hi 👋 I'm Aonniccha Camnuan
+### IT Student & Aspiring Web Designer 🎨💻
 
-Krabi Tecnical Collage
-----------------------
-
-ขอให้มีแต่สิ่งดีๆ
-
-* 🌍  I'm based in Krabi, Thailand
-* ✉️  You can contact me at [68219010038@kbtc.ac.th](mailto:68219010038@kbtc.ac.th)
-
-<p align="left">
-<a href="https://www.linux.org" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/linux-colored.svg" alt="Linux" title="Linux" width="36" height="36" /></a><a href="https://flutter.dev/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/flutter-colored.svg" alt="Flutter" title="Flutter" width="36" height="36" /></a><a href="https://www.docker.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/docker-colored.svg" alt="Docker" title="Docker" width="36" height="36" /></a>
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1000&color=0891B2&center=true&vCenter=true&width=500&lines=Information+Technology+Student;Web+Designer+%26+Frontend+Learner;Based+in+Krabi%2C+Thailand" alt="Typing SVG" />
 </p>
 
-### Socials
+---
 
-<p align="left"> <a href="https://www.github.com/Aonnicchae" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github.svg" width="32" height="32" alt="GitHub" title="GitHub" /> </picture> </a> <a href="https://www.facebook.com/Aonniccha Kamnuan" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/facebook-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/facebook.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/facebook.svg" width="32" height="32" alt="Facebook" title="Facebook" /> </picture> </a></p>
-### Badges
+### 📖 About Me
 
-<b>My GitHub Stats</b>
+- 🎓 Currently studying **Information Technology (IT)** at **Krabi Technical College**
+- 🎯 Passionate about **Web Design (UI/UX)**, Front-End Development, and IT Support
+- 🚀 Learning: HTML5, CSS3, JavaScript, Bootstrap, and Figma
+- 🌍 Based in **Krabi, Thailand**
+- ✉️ Contact me: [68219010038@kbtc.ac.th](mailto:68219010038@kbtc.ac.th)
 
-<a href="http://www.github.com/Aonnicchae"><img src="https://github-readme-stats.vercel.app/api?username=Aonnicchae&show_icons=true&hide=&count_private=true&title_color=0891b2&text_color=ffffff&icon_color=0891b2&bg_color=1c1917&hide_border=true&show_icons=true" alt="Aonnicchae's GitHub stats" /></a>
+---
 
-<a href="https://github.com/Aonnicchae" align="left"><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Aonnicchae&langs_count=10&title_color=0891b2&text_color=ffffff&icon_color=0891b2&bg_color=1c1917&hide_border=true&locale=en&custom_title=Top%20%Languages" alt="Top Languages" /></a>
+### 🛠️ Tech Stack & Tools
+
+**Web Development & Design**
+<p align="left">
+  <a href="https://www.w3.org/html/" target="_blank"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/html5-colored.svg" alt="HTML5" title="HTML5" width="36" height="36" /></a>
+  <a href="https://www.w3.org/Style/CSS/" target="_blank"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/css3-colored.svg" alt="CSS3" title="CSS3" width# Hi <img src="https://user-images.githubusercontent.com/18350557/176309783-0785949b-9127-417c-8b55-ab5a4333674e.gif" width="30px"> I'm Aonniccha Camnuan
+
+<p align="left">
+  <img src="https://readme-typing-svg.demolab.com?font=Prompt&weight=600&size=20&duration=3000&pause=1000&color=0891B2&width=435&lines=IT+Student+%40Krabi+Technical+College;UX%2FUI+%26+Web+Design;Graphics+%26+Logo+Design;Frontend+Development" alt="Typing SVG" />
+</p>
+
+> *"Passionate about technology, web design, and building user-friendly solutions."*
+
+---
+
+### 🙋‍♂️ About Me
+- 🏫 **Education:** นักศึกษา ปวช.2 สาขาเทคโนโลยีสารสนเทศ วิทยาลัยเทคนิคกระบี่ (Krabi Technical College)
+- 📍 **Location:** Krabi, Thailand
+- 🎯 **Focus Areas:** Web Design & Development (UX/UI), Graphic & Logo Design, Basic Inventory Systems, IoT (Arduino)
+- 🚀 **Currently Learning:** Advanced JavaScript, PHP / MySQL, Responsive Design Frameworks
+
+---
+
+### 🌟 Featured Projects & Works
+
+| Project / Work | Description | Tech & Tools Used |
+| :--- | :--- | :--- |
+| 🌐 **Web Design & Development** | ออกแบบ UX/UI และพัฒนาเว็บไซต์ส่วน Front-end รองรับการใช้งานทุกหน้าจอ | Figma, HTML5, CSS3, JS |
+| 📦 **Inventory Management System** | ระบบจัดการสินค้าและเช็กสต็อกสินค้าเบื้องต้น | HTML/CSS, JS, MySQL |
+| 🎨 **Brand Logo & Graphic Design** | ออกแบบโลโก้และอัตลักษณ์แบรนด์ให้กับร้านค้าและองค์กร | Illustrator, Photoshop, Figma |
+
+---
+
+### 🛠️ Tech Stack & Tools
+
+**Languages & Web Development**
+<p align="left">
+  <a href="https://developer.mozilla.org/en-US/docs/Glossary/HTML5" target="_blank" rel="noreferrer">
+    <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/html5-colored.svg" alt="HTML5" title="HTML5" width="36" height="36" />
+  </a>
+  <a href="https://www.mysql.com/" target="_blank" rel="noreferrer">
+    <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/mysql-colored.svg" alt="MySQL" title="MySQL" width="36" height="36" />
+  </a>
+  <a href="https://wordpress.com" target="_blank" rel="noreferrer">
+    <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/wordpress-colored.svg" alt="Wordpress" title="Wordpress" width="36" height="36" />
+  </a>
+</p>
+
+**Design & Creative**
+<p align="left">
+  <a href="https://www.figma.com/" target="_blank" rel="noreferrer">
+    <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/figma-colored.svg" alt="Figma" title="Figma" width="36" height="36" />
+  </a>
+  <a href="https://www.adobe.com/products/illustrator.html" target="_blank" rel="noreferrer">
+    <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/illustrator-colored-dark.svg" alt="Illustrator" title="Illustrator" width="36" height="36" />
+  </a>
+  <a href="https://www.adobe.com/products/photoshop.html" target="_blank" rel="noreferrer">
+    <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/photoshop-colored-dark.svg" alt="Photoshop" title="Photoshop" width="36" height="36" />
+  </a>
+</p>
+
+**Tools, Cloud & Hardware**
+<p align="left">
+  <a href="https://code.visualstudio.com/" target="_blank" rel="noreferrer">
+    <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/visualstudiocode-colored.svg" alt="VS Code" title="VS Code" width="36" height="36" />
+  </a>
+  <a href="https://cloud.google.com/" target="_blank" rel="noreferrer">
+    <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/googlecloud-colored.svg" alt="Google Cloud" title="Google Cloud" width="36" height="36" />
+  </a>
+  <a href="https://store.arduino.cc" target="_blank" rel="noreferrer">
+    <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/arduino-colored.svg" alt="Arduino" title="Arduino" width="36" height="36" />
+  </a>
+</p>
+
