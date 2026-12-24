@@ -1,5 +1,5 @@
 # Hi 👋 I'm Aonniccha Camnuan
-### IT Student & Aspiring Web Designer 🎨💻
+### IT Student 🎨💻
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1000&color=0891B2&center=true&vCenter=true&width=500&lines=Information+Technology+Student;Web+Designer+%26+Frontend+Learner;Based+in+Krabi%2C+Thailand" alt="Typing SVG" />
