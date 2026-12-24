@@ -54,4 +54,13 @@
     <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/arduino-colored.svg" alt="Arduino" title="Arduino" width="36" height="36" />
   </a>
 </p>
+---
+
+ หลักสูตร | ใบเซอร์ |
+| :--- | :--- |
+| 📜 **หลักสูตร Microcontroller** | [ดูใบเซอร์](https://drive.google.com/file/d/1uvvFx5uAD-vM5iwoYU03lyJzXhZ1o_P6/view?usp=sharing) |
+| 📜 **หลักสูตร Microcontroller (Arduino UNO Q AIoT&EdgeAI)** | [ดูใบเซอร์](https://drive.google.com/file/d/1Ktvy5Vt5ctOiH1z8HGjwn0c5g88YKUOl/view?usp=sharing) |
+| 📜 **หลักสูตร AI&Data Analytics (Machine Learning)** | [ดูใบเซอร์](https://drive.google.com/file/d/1cOYk_71aL93E5n2t-qL06JtZch07R45a/view?usp=sharing) |
+| 📜 **หลักสูตร Engineering Fundamentale 1 (Flotronics)** | [ดูใบเซอร์](https://drive.google.com/file/d/1aqyFgktgz5jUB20pXocX79FinAq0ZlR3/view?usp=sharing) |
+| 📜 **หลักสูตร Programming with C/C++** | [ดูใบเซอร์](https://drive.google.com/file/d/1OW5c5LqglNojJeAnmGI6SMlvnpi5MtT2/view?usp=sharing) |
 
